@@ -4,9 +4,9 @@
 
 <br><br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&height=45&lines=diamantenbrutooo)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1&pause=999999&color=55FF55&center=true&vCenter=true&repeat=false&width=550&height=45&lines=diamantenbrutooo" alt="diamantenbrutooo" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=A0A0A0&center=true&vCenter=true&width=600&height=30&lines=Computer+Engineering+Student+%7C+Python+%26+Java+%7C+Building+with+AI)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=24&duration=1&pause=999999&color=AAAAAA&center=true&vCenter=true&repeat=false&width=650&height=35&lines=Computer+Engineering+Student+%7C+Python+%26+Java+%7C+Building+with+AI" alt="Bio" />
 
 📍 Chile
 
