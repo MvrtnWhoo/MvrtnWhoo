@@ -20,13 +20,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=300&height=30&lines=About+Me" alt="About Me Title" />
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=560&height=26&lines=Hi!+I'm+a+Computer+Engineering+student" alt="About Me 1" />
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=620&height=26&lines=Hi!+I'm+a+Computer+Engineering+student+with+9+months" alt="About Me 1" />
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=560&height=26&lines=with+experience+in+Python+and+Java." alt="About Me 2" />
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=620&height=26&lines=of+experience+in+Python+and+Java+(9+months+each)." alt="About Me 2" />
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=560&height=26&lines=I+love+building+personal+projects+on+my+own" alt="About Me 3" />
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=620&height=26&lines=I+love+building+personal+projects+on+my+own" alt="About Me 3" />
 <br>
-<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=560&height=26&lines=and+experimenting+with+new+AI+tools+and+systems." alt="About Me 4" />
+<img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=15&duration=1&pause=999999&color=E0E0E0&center=true&vCenter=true&repeat=false&width=620&height=26&lines=and+experimenting+with+new+AI+tools+and+systems." alt="About Me 4" />
 
 ---
 
