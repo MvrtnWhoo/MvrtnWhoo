@@ -2,8 +2,11 @@
 
 <img src="https://github.com/MvrtnWhoo.png" width="160" height="160" alt="diamantenbrutooo" />
 
-# diamantenbrutooo
-**Computer Engineering Student | Python & Java | Building with AI**
+<br><br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&height=45&lines=diamantenbrutooo)](https://git.io/typing-svg)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=A0A0A0&center=true&vCenter=true&width=600&height=30&lines=Computer+Engineering+Student+%7C+Python+%26+Java+%7C+Building+with+AI)](https://git.io/typing-svg)
 
 📍 Chile
 
@@ -12,7 +15,7 @@
 ---
 
 ### About Me
-Hi! I'm a Computer Engineering student with experience in Python and Java. I love building personal projects on my own and experimenting with new AI tools and systems.
+`Hi! I'm a Computer Engineering student with experience in Python and Java. I love building personal projects on my own and experimenting with new AI tools and systems.`
 
 ---
 
