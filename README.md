@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://github.com/MvrtnWhoo.png" width="160" height="160" alt="Avatar" />
+
 ## About Me
 Hi! I'm a Computer Engineering student with experience in Python and Java. I love building personal projects on my own and experimenting with new AI tools and systems.
 
