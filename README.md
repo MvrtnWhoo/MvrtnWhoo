@@ -16,7 +16,7 @@
 
 ### About Me
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=4500&pause=15000&color=E0E0E0&center=true&vCenter=true&multiline=true&width=520&height=95&lines=Hi!+I'm+a+Computer+Engineering+student;with+experience+in+Python+and+Java.;I+love+building+personal+projects+on+my+own;and+experimenting+with+new+AI+tools+and+systems." alt="About Me" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=4500&pause=15000&color=E0E0E0&center=true&vCenter=true&multiline=true&width=520&height=135&lines=Hi!+I'm+a+Computer+Engineering+student;with+experience+in+Python+and+Java.;I+love+building+personal+projects+on+my+own;and+experimenting+with+new+AI+tools+and+systems." alt="About Me" />
 
 ---
 
